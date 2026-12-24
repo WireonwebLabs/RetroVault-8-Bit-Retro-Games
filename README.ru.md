@@ -8,25 +8,25 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/RetroVault-8-Bit-Retro-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/RetroVault-8-Bit-Retro-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**RetroVault 8-Bit** — Explore a collection of retro arcade games and classic 8-bit adventures.
+**RetroVault 8-Bit** — Исследуйте коллекцию ретро-аркад и классических 8-битных приключений.
 
-[**⬇ Download RetroVault 8-Bit APK**](https://github.com/WireonwebLabs/RetroVault-8-Bit-Retro-Games/releases/download/v15/RetroVault-v15.apk) · [Все версии](https://github.com/WireonwebLabs/RetroVault-8-Bit-Retro-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/retrovault)
+[**⬇ Скачать RetroVault 8-Bit APK**](https://github.com/WireonwebLabs/RetroVault-8-Bit-Retro-Games/releases/download/v15/RetroVault-v15.apk) · [Все версии](https://github.com/WireonwebLabs/RetroVault-8-Bit-Retro-Games/releases) · [Сайт](https://wireonweblabs.netlify.app/app/retrovault)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="RetroVault 8-Bit banner" />
-  <img src="assets/screenshot-1.png" width="230" alt="RetroVault 8-Bit screenshot 1" />
+  <img src="assets/screenshot-1.webp" width="230" alt="RetroVault 8-Bit screenshot 1" />
   <img src="assets/screenshot-2.png" width="230" alt="RetroVault 8-Bit screenshot 2" />
-  <img src="assets/screenshot-3.png" width="230" alt="RetroVault 8-Bit screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="RetroVault 8-Bit screenshot 4" />
+  <img src="assets/screenshot-3.webp" width="230" alt="RetroVault 8-Bit screenshot 3" />
+  <img src="assets/screenshot-4.webp" width="230" alt="RetroVault 8-Bit screenshot 4" />
 </p>
 
 ## Возможности
 
-- **Core Features:** Comprehensive Game Library: Access a wide variety of original retro-style titles, pixel adventures, and arcade challenges inside one convenient application container.
-- **Streamlined Performance:** Built with an optimized, storage-friendly app container designed for smooth frame rates across supported mobile devices.
-- **Classic Touch Controls:** Experience responsive virtual directional controls and intuitive arcade mechanics tailored specifically for modern touchscreens.
-- **Engaging Skill Challenges:** Test your reflexes and timing across multiple difficulty stages, leaderboards, and distinct gameplay modes.
-- **Designed for Portable Play:** RetroVault 8-Bit focuses on pure entertainment and skill-building action.
+- **Обширная библиотека игр:** Получите доступ к широкому спектру оригинальных игр в стиле ретро, ​​пиксельных приключений и аркадных задач в одном удобном контейнере приложений.
+- **Оптимизированная производительность:** Создан на основе оптимизированного и удобного для хранения контейнера приложений, обеспечивающего плавную частоту кадров на поддерживаемых мобильных устройствах.
+- **Классическое сенсорное управление:** Оцените отзывчивое виртуальное управление направлением и интуитивно понятную аркадную механику, специально разработанную для современных сенсорных экранов.
+- **Привлечение навыков:** Проверьте свои рефлексы и скорость на различных уровнях сложности, в таблицах лидеров и в различных режимах игры.
+- **Создан для портативных игр:** RetroVault 8-Bit ориентирован на чистое развлечение и развитие навыков.
 
 ## Как установить
 
@@ -39,4 +39,4 @@
 
 Разработано [WireonwebLabs](https://wireonweblabs.netlify.app) · Поддержка: wireonweblabs@gmail.com
 
-<sub>Ключевые слова: retrovault 8-bit, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>Ключевые слова: ретрохранилище 8-бит, ретро и аркада, андроид игры, ретро игры, аркада, мобильные игры, скачать APK</sub>
